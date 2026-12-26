@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "language": "es",
+  "champions": [
+    {"id": 26000065, "name": "Minero poderoso", "deploymentCost": 4, "abilityCost": 1},
+    {"id": 26000069, "name": "Rey esqueleto", "deploymentCost": 4, "abilityCost": 2},
+    {"id": 26000072, "name": "Reina arquera", "deploymentCost": 5, "abilityCost": 1},
+    {"id": 26000074, "name": "Caballero dorado", "deploymentCost": 4, "abilityCost": 1},
+    {"id": 26000077, "name": "Monje", "deploymentCost": 5, "abilityCost": 1},
+    {"id": 26000093, "name": "Principito", "deploymentCost": 3, "abilityCost": 3},
+    {"id": 26000099, "name": "Goblinstein", "deploymentCost": 5, "abilityCost": 2},
+    {"id": 26000103, "name": "Bandida jefa", "deploymentCost": 6, "abilityCost": 1},
+    {"id": 26000108, "name": "Rey bárbaro", "deploymentCost": 7, "abilityCost": 3}
+  ]
+}
