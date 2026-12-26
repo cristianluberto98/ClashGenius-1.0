@@ -10,8 +10,11 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import java.util.List;
 
 public class MainActivity extends Activity {
+
+    private List<Card> cardCatalog;
 
     private final int BG = Color.rgb(7, 15, 34);
     private final int PANEL = Color.rgb(12, 27, 57);
@@ -23,6 +26,12 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        try {
+            cardCatalog = CardCatalog.load(this);
+            android.util.Log.i("ClashGenius", "Cartas cargadas: " + cardCatalog.size());
+        } catch (Exception e) {
+            android.util.Log.e("ClashGenius", "Error al cargar el catálogo", e);
+        }
         getWindow().setStatusBarColor(BG);
         getWindow().setNavigationBarColor(BG);
 
