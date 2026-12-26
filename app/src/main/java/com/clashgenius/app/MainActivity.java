@@ -2,6 +2,7 @@ package com.clashgenius.app;
 
 import android.app.Activity;
 import android.os.Bundle;
+import android.os.Build;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
@@ -42,6 +43,21 @@ public class MainActivity extends Activity {
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(dp(12), dp(12), dp(12), dp(20));
+
+        root.setOnApplyWindowInsetsListener((view, insets) -> {
+            int top;
+            if (Build.VERSION.SDK_INT >= 30) {
+                top = insets.getInsets(
+                    android.view.WindowInsets.Type.statusBars()
+                ).top;
+            } else {
+                top = insets.getSystemWindowInsetTop();
+            }
+
+            view.setPadding(dp(12), dp(12) + top,
+                    dp(12), dp(20));
+            return insets;
+        });
 
         scroll.addView(root);
 
